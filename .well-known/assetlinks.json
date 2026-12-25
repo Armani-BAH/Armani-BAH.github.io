@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.armani_bah.myfitness",
+    "sha256_cert_fingerprints": ["44:C7:38:5F:E5:6C:D6:EE:88:6F:F8:04:79:BE:90:AD:51:5F:56:E3:41:CF:0E:71:08:CA:1E:D5:FC:26:B4:9C"]
+  }
+}]
